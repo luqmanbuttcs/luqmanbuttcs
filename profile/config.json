@@ -1,0 +1,78 @@
+{
+  "username": "luqmanbuttcs",
+  "name": "LUQMAN",
+  "role": "Software developer building practical digital solutions",
+  "location": "Lahore, Pakistan",
+  "timezone": "Asia/Karachi",
+  "photo": { "file": "avatar.jpg", "left": 10, "top": 0, "size": 330, "tolerance": 30, "squares": 90, "lines": 0.8 },
+  "about": [
+    { "message": "building RouteMates, a carpooling app for UET Lahore", "date": "today" },
+    { "message": "learning software engineering", "date": "this week" },
+    { "message": "shipped Klondike Solitaire in Python and PyQt6", "date": "last month" },
+    { "message": "pushed my first code to GitHub", "date": "2025" }
+  ],
+  "stack": [
+    { "name": "C#", "icon": "csharp" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Selenium", "icon": "selenium" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" }
+  ],
+  "projects": [
+    {
+      "name": "ustad-ai",
+      "url": "https://github.com/luqmanbuttcs/ustad-ai",
+      "description": "Predicts machine failures 24 hours ahead and guides the repair in Urdu.",
+      "language": "TypeScript", "languageColor": "#3178c6",
+      "tags": ["react", "xgboost", "hackathon"]
+    },
+    {
+      "name": "routemates",
+      "url": "https://github.com/luqmanbuttcs/routemates",
+      "description": "Carpooling to UET Lahore, matched on real roads with custom algorithms.",
+      "language": "Python", "languageColor": "#3572A5",
+      "tags": ["dsa", "nicegui", "mysql"]
+    },
+    {
+      "name": "inventory-wms",
+      "url": "https://github.com/luqmanbuttcs/inventory-wms",
+      "description": "Inventory and warehouse management for small businesses in Pakistan.",
+      "language": "TypeScript", "languageColor": "#3178c6",
+      "tags": ["react", "vite", "in progress"]
+    },
+    {
+      "name": "Law-Firm-Management-System",
+      "url": "https://github.com/luqmanbuttcs/Law-Firm-Management-System",
+      "description": "Windows desktop app for a law firm's clients, cases, hearings and invoices.",
+      "language": "C#", "languageColor": "#178600",
+      "tags": ["winforms", "sql server", "oop"]
+    }
+  ],
+  "links": [
+    { "name": "GitHub", "icon": "github", "url": "https://github.com/luqmanbuttcs" },
+    { "name": "LinkedIn", "icon": "linkedin", "url": "https://linkedin.com/in/muhammad-luqman-butt" },
+    { "name": "YouTube", "icon": "youtube", "url": "https://youtube.com/@luqmanbutt0" },
+    { "name": "Email", "icon": "email", "url": "mailto:luqmanbutt.cs@gmail.com" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
